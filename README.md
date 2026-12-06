@@ -8,7 +8,7 @@
 
 ## Currently Building — [Nalqivo](https://github.com/pmsilvazz/nalqivo-showcase)
 
-**Multi-tenant booking, calendar & operations SaaS for service businesses — live in production with a paying clients.**
+**Multi-tenant booking, calendar & operations SaaS for service businesses — live in production with paying clients.**
 
 <a href="https://github.com/pmsilvazz/nalqivo-showcase">
   <img src="https://raw.githubusercontent.com/pmsilvazz/nalqivo-showcase/main/social-preview.png" alt="Nalqivo — Multi-tenant booking, calendar and operations SaaS" width="100%" />

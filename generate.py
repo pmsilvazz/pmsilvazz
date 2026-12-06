@@ -20,14 +20,17 @@ INFO = [
     ("OS", "macOS"),
     ("Host", "ISEP - Instituto Superior de Engenharia do Porto"),
     ("Kernel", "Computer Engineering (Class of 2028)"),
+    ("Founder", "Nalqivo (nalqivosoftware.com)"),
     ("IDE", "IntelliJ IDEA, VS Code"),
     None,  # blank line
-    ("Languages.Programming", "Java, C, SQL"),
+    ("Languages.Code", "TypeScript, Java, C, Python, SQL"),
+    ("Stack", "React, Cloudflare Workers, D1, Stripe"),
     ("Languages.Real", "Portuguese, English"),
-    ("Focus", "Applied Machine Learning"),
+    ("Focus", "SaaS Systems & Applied Machine Learning"),
     ("Location", "Porto, Portugal"),
 ]
 CONTACT = [
+    ("Website", "nalqivosoftware.com"),
     ("LinkedIn", "in/pmsilvaa"),
     ("GitHub", "pmsilvazz"),
 ]
@@ -56,12 +59,22 @@ def gql(query, **variables):
     return body.get("data") or {}
 
 
+USER_Q = """
+query($login: String!) {
+  user(login: $login) {
+    id
+    contributionsCollection {
+      contributionCalendar { totalContributions }
+    }
+  }
+}"""
+
 REPOS_Q = """
 query($login: String!, $cursor: String, $aff: [RepositoryAffiliation]) {
   user(login: $login) {
     repositories(first: 100, after: $cursor, ownerAffiliations: $aff) {
       pageInfo { hasNextPage endCursor }
-      nodes { name owner { login } stargazerCount isFork }
+      nodes { name owner { login } isFork }
     }
   }
 }"""
@@ -99,18 +112,21 @@ def fetch_stats():
     if not TOKEN:
         print("No ACCESS_TOKEN set: building the card without live stats.")
         return None
-    user = gql("query($login: String!) { user(login: $login) { id followers { totalCount } } }",
-               login=USER)["user"]
+    user = gql(USER_Q, login=USER)["user"]
     owned = list_repos(["OWNER"])
     everything = list_repos(["OWNER", "COLLABORATOR", "ORGANIZATION_MEMBER"])
     commits = sum(repo_commits(r["owner"]["login"], r["name"], user["id"])
                   for r in everything if not r["isFork"])
+    contributions = (
+        user.get("contributionsCollection", {})
+        .get("contributionCalendar", {})
+        .get("totalContributions", 0)
+    )
     return dict(
         repos=len(owned),
         contributed=len(everything),
-        stars=sum(r["stargazerCount"] for r in owned),
-        followers=user["followers"]["totalCount"],
         commits=commits,
+        contributions=contributions,
     )
 
 
@@ -151,15 +167,14 @@ def info_lines(stats):
     lines += [kv(*item, TW) if item else [] for item in info]
     lines += [[], section("Contact")] + [kv(k, v, TW) for k, v in CONTACT]
     lines += [[], section("GitHub Stats")]
-    half = 33
     lines.append(
         kv("Repos", [(fmt("repos"), "value"), (" {", "text"), ("Contributed", "key"),
-                     (": ", "text"), (fmt("contributed"), "value"), ("}", "text")], half)
-        + [(" | ", "text")] + kv("Stars", fmt("stars"), TW - half - 1)[1:]
+                     (": ", "text"), (fmt("contributed"), "value"), ("}", "text")], TW)
     )
+    half = 31
     lines.append(
         kv("Commits", fmt("commits"), half)
-        + [(" | ", "text")] + kv("Followers", fmt("followers"), TW - half - 1)[1:]
+        + [(" | ", "text")] + kv("Contributions", fmt("contributions"), TW - half - 1)[1:]
     )
     return lines
 

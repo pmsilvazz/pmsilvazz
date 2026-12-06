@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1114" height="548" viewBox="0 0 1114 548" font-family="ConsolasFallback,Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="16px">
+<style>
+@font-face{font-family:ConsolasFallback;src:local('Consolas'),local('Menlo'),local('DejaVu Sans Mono');}
+text{fill:#24292f;white-space:pre;}
+.key{fill:#953800;}
+.value{fill:#0a3069;}
+.dots{fill:#a0acb9;}
+.add{fill:#1a7f37;}
+.dele{fill:#cf222e;}
+.text{fill:#24292f;}
+.art{fill:#24292f;}
+</style>
+<rect width="1114" height="548" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text class="art" xml:space="preserve">
+<tspan x="24" y="40.0" textLength="192.0" lengthAdjust="spacingAndGlyphs">                  --</tspan>
+<tspan x="24" y="60.0" textLength="259.2" lengthAdjust="spacingAndGlyphs">             =|j|j|+j|**+*+</tspan>
+<tspan x="24" y="80.0" textLength="278.4" lengthAdjust="spacingAndGlyphs">           *!%@@#@k||$kkk%%$+</tspan>
+<tspan x="24" y="100.0" textLength="297.6" lengthAdjust="spacingAndGlyphs">          jkjj$@@@@#%%$@#$$#@#|</tspan>
+<tspan x="24" y="120.0" textLength="307.2" lengthAdjust="spacingAndGlyphs">        j%###k#@@@####$$##@$$@#|</tspan>
+<tspan x="24" y="140.0" textLength="307.2" lengthAdjust="spacingAndGlyphs">        k$%||k%%j||%%%$$#@@#@@$$</tspan>
+<tspan x="24" y="160.0" textLength="307.2" lengthAdjust="spacingAndGlyphs">         -;;-==~--~~~+****|$###*</tspan>
+<tspan x="24" y="180.0" textLength="297.6" lengthAdjust="spacingAndGlyphs">         ,,::;;;::::;;--~~=|%$#</tspan>
+<tspan x="24" y="200.0" textLength="297.6" lengthAdjust="spacingAndGlyphs">        ++|jk*~;;-+!||!!*+=*j%|</tspan>
+<tspan x="24" y="220.0" textLength="307.2" lengthAdjust="spacingAndGlyphs">       %=-jk#$+;~!kk%$%j+==!|!*!</tspan>
+<tspan x="24" y="240.0" textLength="307.2" lengthAdjust="spacingAndGlyphs">        ;,-=+-:-=**=~~---~=*!!*+</tspan>
+<tspan x="24" y="260.0" textLength="297.6" lengthAdjust="spacingAndGlyphs">        :,:-~,,-+++-:::;-~+!!*!</tspan>
+<tspan x="24" y="280.0" textLength="288.0" lengthAdjust="spacingAndGlyphs">         :-*~;-=!|!=-;;-~+!j+~</tspan>
+<tspan x="24" y="300.0" textLength="268.8" lengthAdjust="spacingAndGlyphs">         :=k*=+++|||!*==+*|k</tspan>
+<tspan x="24" y="320.0" textLength="268.8" lengthAdjust="spacingAndGlyphs">         ~:-~~===|$$+~=!*|j|</tspan>
+<tspan x="24" y="340.0" textLength="268.8" lengthAdjust="spacingAndGlyphs">          +,:;~++++~~+!jkkj!</tspan>
+<tspan x="24" y="360.0" textLength="278.4" lengthAdjust="spacingAndGlyphs">            ;--~~~~=*|kkj|*~~</tspan>
+<tspan x="24" y="380.0" textLength="297.6" lengthAdjust="spacingAndGlyphs">             =!$$$$$k|**=-:-k@%</tspan>
+<tspan x="24" y="400.0" textLength="316.8" lengthAdjust="spacingAndGlyphs">           ~~;:-=====~-:,,~$###$*</tspan>
+<tspan x="24" y="420.0" textLength="345.6" lengthAdjust="spacingAndGlyphs">          :;==;----;:,,::*$$$$$$#%j|</tspan>
+<tspan x="24" y="440.0" textLength="374.4" lengthAdjust="spacingAndGlyphs">        ~,:;~%=--:,::,:-j%kkkkk@%%%%%%!</tspan>
+<tspan x="24" y="460.0" textLength="403.2" lengthAdjust="spacingAndGlyphs">      *+=:;-~#=;;:;;::~kkjjk%%$$jjkk%%%kj*</tspan>
+<tspan x="24" y="480.0" textLength="441.6" lengthAdjust="spacingAndGlyphs">   j*+!!!|;;-j;::;:;;~%kj|!|%%|!!!||jjjjjkkkj+</tspan>
+<tspan x="24" y="500.0" textLength="460.8" lengthAdjust="spacingAndGlyphs">  $!!!!!#|:,;!:;;;:,~jkj|!+*%k++++**!|j%k%$####%</tspan>
+<tspan x="24" y="520.0" textLength="460.8" lengthAdjust="spacingAndGlyphs">  k*!!!#j:,,,-;;;:,~k%j*++|$*=====+**jj%$####@##</tspan>
+</text>
+<text x="513.6" y="100.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="text">pedro@silva</tspan><tspan class="dots"> ————————————————————————————————————————————————</tspan></text>
+<text x="513.6" y="120.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">OS:</tspan><tspan class="dots"> ................................................ </tspan><tspan class="value">macOS</tspan></text>
+<text x="513.6" y="140.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Host:</tspan><tspan class="dots"> ... </tspan><tspan class="value">ISEP - Instituto Superior de Engenharia do Porto</tspan></text>
+<text x="513.6" y="160.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Kernel:</tspan><tspan class="dots"> ............. </tspan><tspan class="value">Computer Engineering (Class of 2028)</tspan></text>
+<text x="513.6" y="180.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">IDE:</tspan><tspan class="dots"> .............................. </tspan><tspan class="value">IntelliJ IDEA, VS Code</tspan></text>
+<text x="513.6" y="220.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming:</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Java, C, SQL</tspan></text>
+<text x="513.6" y="240.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Real:</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Portuguese, English</tspan></text>
+<text x="513.6" y="260.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Focus:</tspan><tspan class="dots"> .......................... </tspan><tspan class="value">Applied Machine Learning</tspan></text>
+<text x="513.6" y="280.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Location:</tspan><tspan class="dots"> ................................ </tspan><tspan class="value">Porto, Portugal</tspan></text>
+<text x="513.6" y="320.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">- </tspan><tspan class="text">Contact</tspan><tspan class="dots"> ——————————————————————————————————————————————————</tspan></text>
+<text x="513.6" y="340.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LinkedIn:</tspan><tspan class="dots"> .................................... </tspan><tspan class="value">in/pmsilvaa</tspan></text>
+<text x="513.6" y="360.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">GitHub:</tspan><tspan class="dots"> ........................................ </tspan><tspan class="value">pmsilvazz</tspan></text>
+<text x="513.6" y="400.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">- </tspan><tspan class="text">GitHub Stats</tspan><tspan class="dots"> —————————————————————————————————————————————</tspan></text>
+<text x="513.6" y="420.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Repos:</tspan><tspan class="dots"> ..... </tspan><tspan class="value">-</tspan><tspan class="text"> {</tspan><tspan class="key">Contributed</tspan><tspan class="text">: </tspan><tspan class="value">-</tspan><tspan class="text">}</tspan><tspan class="text"> | </tspan><tspan class="key">Stars:</tspan><tspan class="dots"> ............... </tspan><tspan class="value">-</tspan></text>
+<text x="513.6" y="440.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Commits:</tspan><tspan class="dots"> .................... </tspan><tspan class="value">-</tspan><tspan class="text"> | </tspan><tspan class="key">Followers:</tspan><tspan class="dots"> ........... </tspan><tspan class="value">-</tspan></text>
+<text x="513.6" y="460.0" textLength="576.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Lines of Code on GitHub:</tspan><tspan class="dots"> .................. </tspan><tspan class="value">-</tspan><tspan class="text"> ( </tspan><tspan class="add">-++</tspan><tspan class="text">, </tspan><tspan class="dele">---</tspan><tspan class="text"> )</tspan></text>
+</svg>

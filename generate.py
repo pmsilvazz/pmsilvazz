@@ -67,14 +67,10 @@ query($login: String!, $cursor: String, $aff: [RepositoryAffiliation]) {
 }"""
 
 HISTORY_Q = """
-query($owner: String!, $name: String!, $cursor: String, $id: ID!) {
+query($owner: String!, $name: String!, $id: ID!) {
   repository(owner: $owner, name: $name) {
     defaultBranchRef { target { ... on Commit {
-      history(first: 100, after: $cursor, author: { id: $id }) {
-        totalCount
-        pageInfo { hasNextPage endCursor }
-        nodes { additions deletions }
-      }
+      history(first: 1, author: { id: $id }) { totalCount }
     } } }
   }
 }"""
@@ -91,22 +87,12 @@ def list_repos(affiliations):
         cursor = conn["pageInfo"]["endCursor"]
 
 
-def repo_loc(owner, name, user_id):
-    commits = adds = dels = 0
-    cursor = None
-    while True:
-        data = gql(HISTORY_Q, owner=owner, name=name, cursor=cursor, id=user_id)
-        try:
-            hist = data["repository"]["defaultBranchRef"]["target"]["history"]
-        except (KeyError, TypeError):
-            return 0, 0, 0  # empty repo or no access
-        commits = hist["totalCount"]
-        for n in hist["nodes"]:
-            adds += n["additions"]
-            dels += n["deletions"]
-        if not hist["pageInfo"]["hasNextPage"]:
-            return commits, adds, dels
-        cursor = hist["pageInfo"]["endCursor"]
+def repo_commits(owner, name, user_id):
+    data = gql(HISTORY_Q, owner=owner, name=name, id=user_id)
+    try:
+        return data["repository"]["defaultBranchRef"]["target"]["history"]["totalCount"]
+    except (KeyError, TypeError):
+        return 0  # empty repo or no access
 
 
 def fetch_stats():
@@ -117,18 +103,14 @@ def fetch_stats():
                login=USER)["user"]
     owned = list_repos(["OWNER"])
     everything = list_repos(["OWNER", "COLLABORATOR", "ORGANIZATION_MEMBER"])
-    commits = adds = dels = 0
-    for repo in everything:
-        if repo["isFork"]:
-            continue
-        c, a, d = repo_loc(repo["owner"]["login"], repo["name"], user["id"])
-        commits, adds, dels = commits + c, adds + a, dels + d
+    commits = sum(repo_commits(r["owner"]["login"], r["name"], user["id"])
+                  for r in everything if not r["isFork"])
     return dict(
         repos=len(owned),
         contributed=len(everything),
         stars=sum(r["stargazerCount"] for r in owned),
         followers=user["followers"]["totalCount"],
-        commits=commits, adds=adds, dels=dels, loc=adds - dels,
+        commits=commits,
     )
 
 
@@ -179,9 +161,6 @@ def info_lines(stats):
         kv("Commits", fmt("commits"), half)
         + [(" | ", "text")] + kv("Followers", fmt("followers"), TW - half - 1)[1:]
     )
-    lines.append(kv("Lines of Code on GitHub", [
-        (fmt("loc"), "value"), (" ( ", "text"), (fmt("adds") + "++", "add"),
-        (", ", "text"), (fmt("dels") + "--", "dele"), (" )", "text")], TW))
     return lines
 
 
